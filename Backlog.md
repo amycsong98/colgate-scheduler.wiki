@@ -12,3 +12,4 @@
 * styling the whole app
 * use a server to host the app
 * create a security key and don't upload it on github
+* conflicting time
