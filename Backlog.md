@@ -16,8 +16,8 @@ backlog:
 
 current:
 * change terms functionality & remove terms in search-form
-** change terms functionality done
-** still needs to be implemented for course search-form
+    * change terms functionality done
+    * still needs to be implemented for course search-form
 
 done:
 * delete course functionality (2/8/20)
