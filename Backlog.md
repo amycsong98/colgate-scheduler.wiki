@@ -3,7 +3,7 @@ backlog:
 * use mongodb to store data? instead of relying on api
 * summary page: refer to courseoff
 * header menu & share / print time-table function
-* change terms functionality & remove terms in search-form
+
 * finish off prepare innerHTML function
 * (setting): random colors chosen first for courses on the time-table. later, a user can choose.
 * a function that can guess am/pm. if the function can't guess, ask a user to choose
@@ -13,6 +13,11 @@ backlog:
 * use a server to host the app
 * create a security key and don't upload it on github
 * conflicting time
+
+current:
+* change terms functionality & remove terms in search-form
+- change terms functionality done
+- still needs to be implemented for course search-form
 
 done:
 * delete course functionality (2/8/20)
