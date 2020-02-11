@@ -12,7 +12,7 @@ backlog:
 * styling the whole app
 * use a server to host the app
 * create a security key and don't upload it on github
-
+* simple view (display only things needed (title?) vs detailed view (display all info)
 
 current:
 * change terms functionality & remove terms in search-form
