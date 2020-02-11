@@ -12,7 +12,7 @@ backlog:
 * styling the whole app
 * use a server to host the app
 * create a security key and don't upload it on github
-* conflicting time
+
 
 current:
 * change terms functionality & remove terms in search-form
@@ -21,3 +21,4 @@ current:
 
 done:
 * delete course functionality (2/8/20)
+* do not allow addition of conflicting time courses (2/10/2020)
