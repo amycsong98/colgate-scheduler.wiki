@@ -16,9 +16,9 @@ backlog:
 
 current:
 * change terms functionality & remove terms in search-form
-    * change terms functionality done
+    * change terms functionality done (2/9/20)
     * still needs to be implemented for course search-form
 
 done:
 * delete course functionality (2/8/20)
-* do not allow addition of conflicting time courses (2/10/2020)
+* do not allow addition of conflicting time courses (2/10/20)
