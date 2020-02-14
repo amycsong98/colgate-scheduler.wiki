@@ -5,7 +5,6 @@ backlog:
 * header menu & share / print time-table function
 
 * finish off prepare innerHTML function
-* (setting): random colors chosen first for courses on the time-table. later, a user can choose.
 * a function that can guess am/pm. if the function can't guess, ask a user to choose
 * hovering a course on course-list should display the course on the time-table
 * tooltip when hovering over added courses on time-table
@@ -19,6 +18,9 @@ current:
     * change terms functionality done (2/9/20)
     * still needs to be implemented for course search-form
 
+* (setting): random colors chosen first for courses on the time-table. later, a user can choose.
+    * random colors chosen (done) (2/14/20)
+    * setting needs to be done (also be able to change am/pm)
 done:
 * delete course functionality (2/8/20)
 * do not allow addition of conflicting time courses (2/10/20)
