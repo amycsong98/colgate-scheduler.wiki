@@ -3,9 +3,7 @@ backlog:
 * use mongodb to store data? instead of relying on api
 * summary page: refer to courseoff
 * header menu & share / print time-table function
-
 * finish off prepare innerHTML function
-* a function that can guess am/pm. if the function can't guess, ask a user to choose
 * tooltip when hovering over added courses on time-table
 * styling the whole app
 * use a server to host the app
@@ -20,7 +18,9 @@ current:
 * (setting): random colors chosen first for courses on the time-table. later, a user can choose.
     * random colors chosen (done) (2/14/20)
     * setting needs to be done (also be able to change am/pm)
+
 done:
 * delete course functionality (2/8/20)
 * do not allow addition of conflicting time courses (2/10/20)
 * hovering a course on course-list should display the course on the time-table (2/18/20)
+* a function that can guess am/pm. if the function can't guess, ask a user to choose (2/18/20): not making user choose. user can change it in settings
