@@ -6,7 +6,6 @@ backlog:
 
 * finish off prepare innerHTML function
 * a function that can guess am/pm. if the function can't guess, ask a user to choose
-* hovering a course on course-list should display the course on the time-table
 * tooltip when hovering over added courses on time-table
 * styling the whole app
 * use a server to host the app
@@ -24,3 +23,4 @@ current:
 done:
 * delete course functionality (2/8/20)
 * do not allow addition of conflicting time courses (2/10/20)
+* hovering a course on course-list should display the course on the time-table (2/18/20)
