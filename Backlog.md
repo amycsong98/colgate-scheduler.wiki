@@ -7,7 +7,7 @@ backlog:
 * finish off prepare innerHTML function <- good enough?
 * tooltip when hovering over added courses on time-table <- is this necessary?
 * styling the whole app
-* use a server to host the app
+* use a server to host the app <- firebase?
 * create a security key and don't upload it on github
 * simple view (display only things needed (title?) vs detailed view (display all info)
 
