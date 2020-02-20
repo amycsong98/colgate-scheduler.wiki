@@ -1,4 +1,5 @@
 backlog:
+* different calendars in a single term
 * keep track of how many time the site is visited / used
 * use mongodb to store data? instead of relying on api
 * summary page: refer to courseoff
@@ -9,6 +10,7 @@ backlog:
 * use a server to host the app
 * create a security key and don't upload it on github
 * simple view (display only things needed (title?) vs detailed view (display all info)
+
 
 current:
 * change terms functionality & remove terms in search-form
