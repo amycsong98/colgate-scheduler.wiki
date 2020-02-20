@@ -3,8 +3,8 @@ backlog:
 * use mongodb to store data? instead of relying on api
 * summary page: refer to courseoff
 * header menu & share / print time-table function
-* finish off prepare innerHTML function
-* tooltip when hovering over added courses on time-table
+* finish off prepare innerHTML function <- good enough?
+* tooltip when hovering over added courses on time-table <- is this necessary?
 * styling the whole app
 * use a server to host the app
 * create a security key and don't upload it on github
