@@ -15,9 +15,7 @@ current:
     * change terms functionality done (2/9/20)
     * still needs to be implemented for course search-form
 
-* (setting): random colors chosen first for courses on the time-table. later, a user can choose.
-    * random colors chosen (done) (2/14/20)
-    * setting needs to be done (also be able to change am/pm)
+
 
 
 done:
@@ -26,3 +24,6 @@ done:
 * hovering a course on course-list should display the course on the time-table (2/18/20)
 * a function that can guess am/pm. if the function can't guess, ask a user to choose (2/18/20): not making user choose. user can change it in settings
 * change time: [hour, min, ampm] -> [hour, min] and create am pm field for a course instead (2/20/20)
+* (setting): random colors chosen first for courses on the time-table. later, a user can choose.
+    * random colors chosen (done) (2/14/20)
+    * setting needs to be done (also be able to change am/pm) (2/20/20)
