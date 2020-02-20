@@ -18,6 +18,7 @@ current:
 * (setting): random colors chosen first for courses on the time-table. later, a user can choose.
     * random colors chosen (done) (2/14/20)
     * setting needs to be done (also be able to change am/pm)
+* change time: [hour, min, ampm] -> [hour, min] and create am pm field for a course instead
 
 done:
 * delete course functionality (2/8/20)
