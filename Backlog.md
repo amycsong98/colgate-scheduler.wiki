@@ -12,6 +12,7 @@ backlog:
 * simple view (display only things needed (title?) vs detailed view (display all info)
 * bug: after selecting conflicting time remove color. 
 * make hovering transparent 
+* count number of credits
 
 current:
 * change terms functionality & remove terms in search-form
