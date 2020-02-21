@@ -10,7 +10,8 @@ backlog:
 * use a server to host the app <- firebase?
 * create a security key and don't upload it on github
 * simple view (display only things needed (title?) vs detailed view (display all info)
-
+* bug: after selecting conflicting time remove color. 
+* make hovering transparent 
 
 current:
 * change terms functionality & remove terms in search-form
