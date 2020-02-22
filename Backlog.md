@@ -14,7 +14,9 @@ backlog:
 * make hovering transparent 
 * count number of credits
 * disable keydown (esc) on input dialog
-* highlight current schedule
+* highlight current schedule and term
+
+
 current:
 * change terms functionality & remove terms in search-form
     * change terms functionality done (2/9/20)
