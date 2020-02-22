@@ -1,5 +1,4 @@
 backlog:
-* different calendars in a single term
 * keep track of how many time the site is visited / used
 * use mongodb to store data? instead of relying on api
 * summary page: refer to courseoff
@@ -33,3 +32,4 @@ done:
 * (setting): random colors chosen first for courses on the time-table. later, a user can choose.
     * random colors chosen (done) (2/14/20)
     * setting needs to be done (also be able to change am/pm) (2/20/20)
+* different calendars in a single term (2/21/20)
