@@ -14,6 +14,7 @@ backlog:
 * bug: after selecting, hover doesn't work
 * make hovering transparent 
 * count number of credits
+* disable keydown (esc) on input dialog
 
 current:
 * change terms functionality & remove terms in search-form
