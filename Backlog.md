@@ -15,7 +15,7 @@ backlog:
 * count number of credits
 * disable keydown (esc) on input dialog
 * highlight current schedule and term
-
+* bug: add new schedule => esc => 
 
 current:
 * change terms functionality & remove terms in search-form
