@@ -11,6 +11,7 @@ backlog:
 * create a security key and don't upload it on github
 * simple view (display only things needed (title?) vs detailed view (display all info)
 * bug: after selecting conflicting time remove color. 
+* bug: after selecting, hover doesn't work
 * make hovering transparent 
 * count number of credits
 
