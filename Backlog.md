@@ -12,7 +12,7 @@ backlog:
 * bug: after selecting conflicting time remove color. 
 * bug: after selecting, hover doesn't work
 * make hovering transparent 
-* count number of credits
+* count number of credits <- need python server
 
 current:
 * change terms functionality & remove terms in search-form
