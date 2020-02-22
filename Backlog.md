@@ -14,7 +14,6 @@ backlog:
 * make hovering transparent 
 * count number of credits
 * disable keydown (esc) on input dialog
-* highlight current schedule and term
 * bug: add new schedule => esc => 
 
 current:
