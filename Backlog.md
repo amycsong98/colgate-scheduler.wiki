@@ -9,7 +9,6 @@ backlog:
 * use a server to host the app <- firebase?
 * create a security key and don't upload it on github
 * simple view (display only things needed (title?) vs detailed view (display all info)
-* bug: after selecting conflicting time remove color. 
 * bug: after selecting, hover doesn't work
 
 * count number of credits <- need python server
@@ -33,3 +32,4 @@ done:
     * setting needs to be done (also be able to change am/pm) (2/20/20)
 * different calendars in a single term (2/21/20)
 * make hovering transparent (2/23/20)
+* bug: after selecting conflicting time remove color. (2/23/20)
