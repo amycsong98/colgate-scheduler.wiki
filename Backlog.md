@@ -9,7 +9,7 @@ backlog:
 * use a server to host the app <- firebase?
 * create a security key and don't upload it on github
 * simple view (display only things needed (title?) vs detailed view (display all info)
-* bug: after selecting, hover doesn't work
+* bug: after selecting, hover doesn't work <- don't need
 
 * count number of credits <- need python server
 
