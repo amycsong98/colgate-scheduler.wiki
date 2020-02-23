@@ -11,7 +11,7 @@ backlog:
 * simple view (display only things needed (title?) vs detailed view (display all info)
 * bug: after selecting conflicting time remove color. 
 * bug: after selecting, hover doesn't work
-* make hovering transparent 
+
 * count number of credits <- need python server
 
 current:
@@ -32,3 +32,4 @@ done:
     * random colors chosen (done) (2/14/20)
     * setting needs to be done (also be able to change am/pm) (2/20/20)
 * different calendars in a single term (2/21/20)
+* make hovering transparent (2/23/20)
