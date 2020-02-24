@@ -2,7 +2,7 @@ backlog:
 * keep track of how many time the site is visited / used
 * use mongodb to store data? instead of relying on api
 * summary page: refer to courseoff
-* header menu & share / print time-table function
+* share functionality?
 * finish off prepare innerHTML function <- good enough?
 * tooltip when hovering over added courses on time-table <- is this necessary?
 * styling the whole app
@@ -33,3 +33,4 @@ done:
 * different calendars in a single term (2/21/20)
 * make hovering transparent (2/23/20)
 * bug: after selecting conflicting time remove color. (2/23/20)
+* header menu & print time-table function (2/23/20)
