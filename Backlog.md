@@ -1,4 +1,5 @@
 backlog:
+* when updating a course check against conflicting time
 * keep track of how many time the site is visited / used
 * use mongodb to store data? instead of relying on api
 * summary page: refer to courseoff
