@@ -1,5 +1,4 @@
 backlog:
-* when updating a course check against conflicting time
 * keep track of how many time the site is visited / used
 * summary page: refer to courseoff
 * styling the whole app
@@ -32,3 +31,4 @@ done:
 * bug: after selecting conflicting time remove color. (2/23/20)
 * header menu & print time-table function (2/23/20)
 * change terms functionality & remove terms in search-form (2/9/20)
+* when updating a course check against conflicting time (3/13/20)
