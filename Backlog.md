@@ -15,12 +15,6 @@ backlog:
 * count number of credits <- need python server
 
 current:
-* change terms functionality & remove terms in search-form
-    * change terms functionality done (2/9/20)
-    * still needs to be implemented for course search-form
-
-
-
 
 done:
 * delete course functionality (2/8/20)
@@ -35,3 +29,4 @@ done:
 * make hovering transparent (2/23/20)
 * bug: after selecting conflicting time remove color. (2/23/20)
 * header menu & print time-table function (2/23/20)
+* change terms functionality & remove terms in search-form (2/9/20)
