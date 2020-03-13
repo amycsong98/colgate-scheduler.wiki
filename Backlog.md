@@ -1,17 +1,19 @@
 backlog:
 * when updating a course check against conflicting time
 * keep track of how many time the site is visited / used
-* use mongodb to store data? instead of relying on api
 * summary page: refer to courseoff
-* share functionality?
-* finish off prepare innerHTML function <- good enough?
-* tooltip when hovering over added courses on time-table <- is this necessary?
 * styling the whole app
 * use a server to host the app <- firebase?
 * create a security key and don't upload it on github
-* simple view (display only things needed (title?) vs detailed view (display all info)
-* bug: after selecting, hover doesn't work <- don't need
 
+Good enough?
+* finish off prepare innerHTML function <- good enough?
+* tooltip when hovering over added courses on time-table <- is this necessary?
+
+Version 2
+* use mongodb to store data? instead of relying on api 
+* share functionality?
+* simple view (display only things needed (title?) vs detailed view (display all info)
 * count number of credits <- need python server
 
 current:
